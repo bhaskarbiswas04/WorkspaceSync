@@ -12,6 +12,8 @@ import {
 //   PanelLeftClose,
 } from "lucide-react";
 
+// This is a dummy comment, might delete later.
+
 import { useAppDispatch } from "../../hooks/useAppDispatch";
 import { useAppSelector } from "../../hooks/useAppSelector";
 

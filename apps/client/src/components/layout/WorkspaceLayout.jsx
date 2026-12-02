@@ -284,3 +284,5 @@ function WorkspaceLayout({ workspace, children }) {
 }
 
 export default WorkspaceLayout;
+
+// We are the sources and get the records of the information

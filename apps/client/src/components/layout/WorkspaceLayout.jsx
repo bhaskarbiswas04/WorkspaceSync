@@ -284,5 +284,3 @@ function WorkspaceLayout({ workspace, children }) {
 }
 
 export default WorkspaceLayout;
-
-// We are the sources of society
